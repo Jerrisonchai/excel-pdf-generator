@@ -1,0 +1,16 @@
+<customUI xmlns="http://schemas.microsoft.com/office/2009/07/customui">
+  <ribbon>
+    <tabs>
+      <tab id="tabPDFTools" label="PDF Tools">
+        <group id="grpQuickExport" label="PDF Generator">
+          <button id="btnExportActive"
+                  label="Print Active Sheet to PDF"
+                  size="large"
+                  imageMso="FileSaveAsPdfOrXps"
+                  supertip="Exports the active worksheet as a PDF in the same folder as the workbook."
+                  onAction="Ribbon_ExportActiveSheet" />
+        </group>
+      </tab>
+    </tabs>
+  </ribbon>
+</customUI>
